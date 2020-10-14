@@ -1,0 +1,4 @@
+| Name | Classification | Detection | Approx. size | DOI | Notes |
+|------|----------------|-----------|--------------|-----|-------|
+|[Russian Traffic Sign Dataset](http://graphics.cs.msu.ru/ru/node/1266)|+|+|170k|[Click](https://www.doi.org/10.18287/2412-6179-2016-40-2-294-300)|From Russia. Contains photos with different weather conditions, viewing angle, camera quality|
+|[Traffic Signs Preprocessed](https://www.kaggle.com/valentynsichkar/traffic-signs-preprocessed)|-|+|90k|[Click](https://www.doi.org/10.17586/2226-1494-2019-19-3-546-552)|Dataset already equalized and preprocessed with multiple techniques|
