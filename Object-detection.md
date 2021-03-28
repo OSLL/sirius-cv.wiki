@@ -12,3 +12,9 @@ https://github.com/HRNet/HRNet-Object-Detection - без примера, но hy
 
 ### Facebookresearch
 
+1) Проблема 1
+Решение: 
+
+
+2) Проблема 2
+Решение: 
