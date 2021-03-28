@@ -12,9 +12,5 @@ https://github.com/HRNet/HRNet-Object-Detection - без примера, но hy
 
 ### Facebookresearch
 
-1) Проблема 1
-Решение: 
-
-
-2) Проблема 2
-Решение: 
+1) Проблема Надо со всего репозитория файлы искать по поиску
+Решение: https://colab.research.google.com/drive/16jcaJoc6bCFAQ96jDe2HwtXj7BMD_-m5 готовое API быстро и без выноса мозгов
